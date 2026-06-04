@@ -1,0 +1,36 @@
+# Packrift SKU Fit + Substitution Matrix
+
+- Home: https://packrift-fit-substitution-matrix.vercel.app/
+- Methodology: https://packrift-fit-substitution-matrix.vercel.app/methodology
+- Families: https://packrift-fit-substitution-matrix.vercel.app/families
+- API: https://packrift-fit-substitution-matrix.vercel.app/api
+- OpenAPI: https://packrift-fit-substitution-matrix.vercel.app/openapi.json
+- Agent Manifest: https://packrift-fit-substitution-matrix.vercel.app/.well-known/agent-manifest.json
+- Sitemap: https://packrift-fit-substitution-matrix.vercel.app/sitemap.xml
+- Complete SKU pages: 2510
+- Same-family pair universe: 2231322
+- Published top-K review rows: 50092
+- Crawlable owned URLs: 2547
+
+## Related Packrift-owned resources
+
+- Packrift Operations Resource Graph: https://packrift-operations-resource-graph.vercel.app/ - AI-approved Packrift product operation records for procurement, warehouse, packing, and AI-commerce workflows.
+- Packrift packaging tools hub: https://packrift.com/pages/tools - Buyer-facing calculators, tools, and Packrift resource links on the live commerce domain.
+
+## Downloads
+
+- Matrix manifest: https://packrift-fit-substitution-matrix.vercel.app/data/manifest.json
+- Complete AI-approved SKU records: https://packrift-fit-substitution-matrix.vercel.app/data/products.json
+- Family summary: https://packrift-fit-substitution-matrix.vercel.app/data/families.json
+- Top fit relationships JSONL: https://packrift-fit-substitution-matrix.vercel.app/data/top-fit-relationships.jsonl
+- Top fit relationships CSV: https://packrift-fit-substitution-matrix.vercel.app/data/top-fit-relationships.csv
+- Sample fit relationships JSONL: https://packrift-fit-substitution-matrix.vercel.app/data/sample-fit-relationships.jsonl
+- MLCommons Croissant 1.1 metadata: https://packrift-fit-substitution-matrix.vercel.app/metadata.json
+- Frictionless Data Package metadata: https://packrift-fit-substitution-matrix.vercel.app/datapackage.json
+- RO-Crate metadata: https://packrift-fit-substitution-matrix.vercel.app/ro-crate-metadata.json
+- DCAT JSON-LD metadata: https://packrift-fit-substitution-matrix.vercel.app/dcat.jsonld
+- DataCite-ready metadata: https://packrift-fit-substitution-matrix.vercel.app/datacite.json
+- Citation metadata: https://packrift-fit-substitution-matrix.vercel.app/CITATION.cff
+- SHA-256 checksums: https://packrift-fit-substitution-matrix.vercel.app/checksums.sha256
+
+This is an owned Packrift research asset. It is not a third-party backlink corpus and does not approve substitutes.

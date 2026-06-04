@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this Packrift fit matrix, cite the public dataset card and Packrift source URL."
+title: "Packrift SKU Fit + Substitution Matrix"
+type: dataset
+authors:
+  - name: "Packrift"
+    website: "https://packrift.com/"
+date-released: "2026-05-28"
+url: "https://packrift-fit-substitution-matrix.vercel.app/"
+abstract: "Source-backed same-family fit and substitution review candidates for AI-approved Packrift packaging SKUs."
+keywords:
+  - packaging
+  - SKU fit
+  - substitution matrix
+  - procurement
+  - Packrift

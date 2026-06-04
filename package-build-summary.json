@@ -1,0 +1,44 @@
+{
+  "boundary": "Already-public app source, sanitized generator, public data, public generated sidecars, and representative public HTML samples only; private/local/deploy/proof artifacts excluded.",
+  "count_treatment": {
+    "do_not_count_separately": [
+      "raw files",
+      "API views",
+      "README views",
+      "browser duplicate views",
+      "already-counted live Fit + Substitution Matrix routes",
+      "Fit + Substitution Gateway source package",
+      "sitemap URLs",
+      "live sidecars",
+      "IndexNow receipts",
+      "Wayback captures",
+      "Not Human Search report already counted",
+      "Packrift.com product pages",
+      "local package folder"
+    ],
+    "github_repo": "count as one verified third-party source surface after public GitHub readback passes",
+    "software_heritage": "count as one verified non-GitHub archive/source surface only after succeeded/full with a corrected non-null snapshot and archived checksum readback"
+  },
+  "counts": {
+    "complete_approved_products": 2510,
+    "crawlable_family_pages": 9,
+    "crawlable_owned_url_count": 2547,
+    "crawlable_packrift_mentions": 100301,
+    "crawlable_sku_pages": 2510,
+    "family_count": 9,
+    "full_same_family_ordered_pairs": 2231322,
+    "published_top_k_per_product": 20,
+    "published_top_k_relationships": 50092,
+    "sample_html_files": 5,
+    "sitemap_unique_urls": 2547,
+    "sitemap_urls": 2547,
+    "skipped_rows": 10419,
+    "source_rows": 12929
+  },
+  "generated_at": "2026-06-04T06:24:24.573227+00:00",
+  "package": "Packrift SKU Fit + Substitution Matrix Public Source",
+  "repo_url": "https://github.com/Packrift/packrift-fit-substitution-matrix",
+  "source_label": "Packrift public product specification graph snapshot (AI-approved complete rows only)",
+  "source_site": "https://packrift-fit-substitution-matrix.vercel.app/",
+  "validation_receipt": "package-validation-2026-06-04-0626-UTC.json"
+}

@@ -1,0 +1,108 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/"
+  },
+  "@id": "https://packrift-fit-substitution-matrix.vercel.app/",
+  "@type": "dcat:Dataset",
+  "dct:title": "Packrift SKU Fit + Substitution Matrix",
+  "dct:description": "Source-backed same-family fit and substitution review candidates for AI-approved Packrift packaging SKUs.",
+  "dct:publisher": {
+    "@id": "https://packrift.com/#organization",
+    "@type": "foaf:Organization",
+    "foaf:name": "Packrift"
+  },
+  "dct:modified": "2026-05-28",
+  "dct:relation": [
+    "https://packrift-operations-resource-graph.vercel.app/",
+    "https://packrift.com/pages/tools"
+  ],
+  "dcat:keyword": [
+    "Packrift",
+    "packaging",
+    "SKU fit",
+    "substitution matrix",
+    "AI commerce"
+  ],
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Matrix manifest",
+      "dcat:mediaType": "application/json",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/data/manifest.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Complete AI-approved SKU records",
+      "dcat:mediaType": "application/json",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/data/products.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Family summary",
+      "dcat:mediaType": "application/json",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/data/families.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Top fit relationships JSONL",
+      "dcat:mediaType": "application/x-ndjson",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/data/top-fit-relationships.jsonl"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Top fit relationships CSV",
+      "dcat:mediaType": "text/csv",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/data/top-fit-relationships.csv"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Sample fit relationships JSONL",
+      "dcat:mediaType": "application/x-ndjson",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/data/sample-fit-relationships.jsonl"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "MLCommons Croissant 1.1 metadata",
+      "dcat:mediaType": "application/ld+json; profile=\"http://mlcommons.org/croissant/1.1\"",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/metadata.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Frictionless Data Package metadata",
+      "dcat:mediaType": "application/json",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/datapackage.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "RO-Crate metadata",
+      "dcat:mediaType": "application/json",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/ro-crate-metadata.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "DCAT JSON-LD metadata",
+      "dcat:mediaType": "application/ld+json",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/dcat.jsonld"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "DataCite-ready metadata",
+      "dcat:mediaType": "application/json",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/datacite.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Citation metadata",
+      "dcat:mediaType": "text/plain",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/CITATION.cff"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "SHA-256 checksums",
+      "dcat:mediaType": "text/plain",
+      "dcat:downloadURL": "https://packrift-fit-substitution-matrix.vercel.app/checksums.sha256"
+    }
+  ]
+}

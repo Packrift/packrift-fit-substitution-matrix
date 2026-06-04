@@ -1,0 +1,416 @@
+{
+  "checks": {
+    "checksum_entries": 38,
+    "data_counts": {
+      "families": 9,
+      "product_top_candidates": 2510,
+      "products": 2510
+    },
+    "excluded_artifact_hits": [],
+    "expected_checksum_entries": 38,
+    "file_count_excluding_git": 40,
+    "files": [
+      ".gitignore",
+      ".nojekyll",
+      "CITATION.cff",
+      "README.md",
+      "agent-manifest.json",
+      "ai-plugin.json",
+      "api/app.js",
+      "build-fit-matrix.mjs",
+      "checksums.sha256",
+      "data/families.json",
+      "data/manifest.json",
+      "data/product-top-candidates.json",
+      "data/products.json",
+      "datacite.json",
+      "datapackage.json",
+      "dcat.jsonld",
+      "llms.txt",
+      "metadata.json",
+      "openapi.json",
+      "openapi.yaml",
+      "package-build-summary.json",
+      "package-checksums.sha256",
+      "package-validation-2026-06-04-0626-UTC.json",
+      "public/data/CHECKSUMS.sha256",
+      "public/data/families.json",
+      "public/data/manifest.json",
+      "public/data/product-top-candidates.json",
+      "public/data/products.json",
+      "public/data/sample-fit-relationships.jsonl",
+      "public/data/top-fit-relationships.csv",
+      "public/data/top-fit-relationships.jsonl",
+      "ro-crate-metadata.json",
+      "robots.txt",
+      "samples/families.html",
+      "samples/family-boxes.html",
+      "samples/methodology.html",
+      "samples/product-1066.html",
+      "samples/root.html",
+      "sitemap.xml",
+      "vercel.json"
+    ],
+    "final_inventory_refresh": "final receipt rerun after validation file creation; live and render parity retained from prior full validation in this receipt",
+    "live_byte_parity": {
+      "CITATION.cff": {
+        "bytes": 545,
+        "content_type": "text/plain; charset=utf-8",
+        "live_sha256": "a43abf2dcf6ecdbc901d1732ddb435df73805f7f06be598db0c18369ecefd701",
+        "local_sha256": "a43abf2dcf6ecdbc901d1732ddb435df73805f7f06be598db0c18369ecefd701",
+        "matches": true,
+        "path": "/CITATION.cff",
+        "status": 200
+      },
+      "agent-manifest.json": {
+        "bytes": 4639,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "56603b3577c399b3702cf44797c18aafab4d1ea7cdc5b851666c78d93f33e69b",
+        "local_sha256": "56603b3577c399b3702cf44797c18aafab4d1ea7cdc5b851666c78d93f33e69b",
+        "matches": true,
+        "path": "/agent-manifest.json",
+        "status": 200
+      },
+      "ai-plugin.json": {
+        "bytes": 792,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "757e8a3b031ae8d3a9e7b871c62800518d17eb859436c1d590cf176046625954",
+        "local_sha256": "757e8a3b031ae8d3a9e7b871c62800518d17eb859436c1d590cf176046625954",
+        "matches": true,
+        "path": "/.well-known/ai-plugin.json",
+        "status": 200
+      },
+      "checksums.sha256": {
+        "bytes": 495,
+        "content_type": "text/plain; charset=utf-8",
+        "live_sha256": "20f51f1282339ab122d25fdb8f119fa63545b0ad7381bf0ef3970f6af788e6d6",
+        "local_sha256": "20f51f1282339ab122d25fdb8f119fa63545b0ad7381bf0ef3970f6af788e6d6",
+        "matches": true,
+        "path": "/checksums.sha256",
+        "status": 200
+      },
+      "datacite.json": {
+        "bytes": 1635,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "c49a124d8404827618a833c6fb6c0d16912b201bdd6a598c38b445e0830deb58",
+        "local_sha256": "c49a124d8404827618a833c6fb6c0d16912b201bdd6a598c38b445e0830deb58",
+        "matches": true,
+        "path": "/datacite.json",
+        "status": 200
+      },
+      "datapackage.json": {
+        "bytes": 3758,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "b4e8a9bb77a7030d09af9833bc93dba2f893903e99538ccec8f3e01aed52d432",
+        "local_sha256": "b4e8a9bb77a7030d09af9833bc93dba2f893903e99538ccec8f3e01aed52d432",
+        "matches": true,
+        "path": "/datapackage.json",
+        "status": 200
+      },
+      "dcat.jsonld": {
+        "bytes": 4028,
+        "content_type": "application/ld+json; charset=utf-8",
+        "live_sha256": "934c9548574b6369151be7ebacc525507186a0fe877b3574325d80a19f80be88",
+        "local_sha256": "934c9548574b6369151be7ebacc525507186a0fe877b3574325d80a19f80be88",
+        "matches": true,
+        "path": "/dcat.jsonld",
+        "status": 200
+      },
+      "llms.txt": {
+        "bytes": 2533,
+        "content_type": "text/plain; charset=utf-8",
+        "live_sha256": "f4f1355b5f9e8d241d0d48b2d43a70022f9df0911cf302ac169e0d5d3116a5a8",
+        "local_sha256": "f4f1355b5f9e8d241d0d48b2d43a70022f9df0911cf302ac169e0d5d3116a5a8",
+        "matches": true,
+        "path": "/llms.txt",
+        "status": 200
+      },
+      "metadata.json": {
+        "bytes": 7666,
+        "content_type": "application/ld+json; profile=\"http://mlcommons.org/croissant/1.1\"; charset=utf-8",
+        "live_sha256": "ac707472cdf7f59b6ceeab74873046ce248d6aa6193045176d3efd77f0624edf",
+        "local_sha256": "ac707472cdf7f59b6ceeab74873046ce248d6aa6193045176d3efd77f0624edf",
+        "matches": true,
+        "path": "/metadata.json",
+        "status": 200
+      },
+      "openapi.json": {
+        "bytes": 2324,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "97a5b6374550a48c4da5164aa40adc95e12527a570e1c3b89b112991af1523a9",
+        "local_sha256": "97a5b6374550a48c4da5164aa40adc95e12527a570e1c3b89b112991af1523a9",
+        "matches": true,
+        "path": "/openapi.json",
+        "status": 200
+      },
+      "openapi.yaml": {
+        "bytes": 918,
+        "content_type": "application/yaml; charset=utf-8",
+        "live_sha256": "0234055aa390212d9413ed78eacb53f6e9b8adc8ad2493ecadf2219f12421f1c",
+        "local_sha256": "0234055aa390212d9413ed78eacb53f6e9b8adc8ad2493ecadf2219f12421f1c",
+        "matches": true,
+        "path": "/openapi.yaml",
+        "status": 200
+      },
+      "public/data/CHECKSUMS.sha256": {
+        "bytes": 617,
+        "content_type": "text/plain; charset=utf-8",
+        "live_sha256": "951a1e17c17c1e739ed78ba001f6adb426f73b9ff3748ca9bad7e2ece043bd55",
+        "local_sha256": "951a1e17c17c1e739ed78ba001f6adb426f73b9ff3748ca9bad7e2ece043bd55",
+        "matches": true,
+        "path": "/data/CHECKSUMS.sha256",
+        "status": 200
+      },
+      "public/data/families.json": {
+        "bytes": 2225,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "ff7556e3df8b8df4acad9be2842063c455287fdf5723b8f5e9538b092d87178c",
+        "local_sha256": "ff7556e3df8b8df4acad9be2842063c455287fdf5723b8f5e9538b092d87178c",
+        "matches": true,
+        "path": "/data/families.json",
+        "status": 200
+      },
+      "public/data/manifest.json": {
+        "bytes": 1295,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "07c3a2ad97ff2fd90214ce0172f8ef6c5755bd7adacc91852095573319065a15",
+        "local_sha256": "07c3a2ad97ff2fd90214ce0172f8ef6c5755bd7adacc91852095573319065a15",
+        "matches": true,
+        "path": "/data/manifest.json",
+        "status": 200
+      },
+      "public/data/product-top-candidates.json": {
+        "bytes": 12778564,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "b527796d1fa08c5345a0ac4d18efbd2565dddace6d086038c691bd4f7418e22f",
+        "local_sha256": "b527796d1fa08c5345a0ac4d18efbd2565dddace6d086038c691bd4f7418e22f",
+        "matches": true,
+        "path": "/data/product-top-candidates.json",
+        "status": 200
+      },
+      "public/data/products.json": {
+        "bytes": 2512791,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "b88f1cf89a2b75372ea37e4d3f1e6b6cf0aecefc555eb50a7dcce1e4f09cadbd",
+        "local_sha256": "b88f1cf89a2b75372ea37e4d3f1e6b6cf0aecefc555eb50a7dcce1e4f09cadbd",
+        "matches": true,
+        "path": "/data/products.json",
+        "status": 200
+      },
+      "public/data/sample-fit-relationships.jsonl": {
+        "bytes": 2692940,
+        "content_type": "application/x-ndjson; charset=utf-8",
+        "live_sha256": "a2396a87caa3e8a024993154cd8510853b2a9388aebdfa13104b60f741928026",
+        "local_sha256": "a2396a87caa3e8a024993154cd8510853b2a9388aebdfa13104b60f741928026",
+        "matches": true,
+        "path": "/data/sample-fit-relationships.jsonl",
+        "status": 200
+      },
+      "public/data/top-fit-relationships.csv": {
+        "bytes": 21706406,
+        "content_type": "text/csv; charset=utf-8",
+        "live_sha256": "b0a9b33a9dfc883afda5a6575d82c8f5af325e9e9e6a48af2d0ceb2e09876855",
+        "local_sha256": "b0a9b33a9dfc883afda5a6575d82c8f5af325e9e9e6a48af2d0ceb2e09876855",
+        "matches": true,
+        "path": "/data/top-fit-relationships.csv",
+        "status": 200
+      },
+      "public/data/top-fit-relationships.jsonl": {
+        "bytes": 54279014,
+        "content_type": "application/x-ndjson; charset=utf-8",
+        "live_sha256": "32b21207a95e2a9ff6fca4c08a5d04e9524a0d6c3d4461d8022130efa1bf4a12",
+        "local_sha256": "32b21207a95e2a9ff6fca4c08a5d04e9524a0d6c3d4461d8022130efa1bf4a12",
+        "matches": true,
+        "path": "/data/top-fit-relationships.jsonl",
+        "status": 200
+      },
+      "ro-crate-metadata.json": {
+        "bytes": 6009,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "2204e89f5c521edb66088ca40937b260c0f6e1b14bfc0a7c05d78372eef4c617",
+        "local_sha256": "2204e89f5c521edb66088ca40937b260c0f6e1b14bfc0a7c05d78372eef4c617",
+        "matches": true,
+        "path": "/ro-crate-metadata.json",
+        "status": 200
+      },
+      "robots.txt": {
+        "bytes": 265,
+        "content_type": "text/plain; charset=utf-8",
+        "live_sha256": "c318186f715589bec1f730bd2820281272dba7ff6696ced207b4fcc4d34d24ed",
+        "local_sha256": "c318186f715589bec1f730bd2820281272dba7ff6696ced207b4fcc4d34d24ed",
+        "matches": true,
+        "path": "/robots.txt",
+        "status": 200
+      },
+      "samples/families.html": {
+        "bytes": 4593,
+        "content_type": "text/html; charset=utf-8",
+        "live_sha256": "5f783f28e9ddfddf2e68993ff5c59f7a3bd542f39b1e2368e0a1e788555a636f",
+        "local_sha256": "5f783f28e9ddfddf2e68993ff5c59f7a3bd542f39b1e2368e0a1e788555a636f",
+        "matches": true,
+        "path": "/families",
+        "status": 200
+      },
+      "samples/family-boxes.html": {
+        "bytes": 145023,
+        "content_type": "text/html; charset=utf-8",
+        "live_sha256": "264b86b75014d34178be96aac0160590a76aa1359058e6ca3029e474fdbf148a",
+        "local_sha256": "264b86b75014d34178be96aac0160590a76aa1359058e6ca3029e474fdbf148a",
+        "matches": true,
+        "path": "/families/boxes",
+        "status": 200
+      },
+      "samples/methodology.html": {
+        "bytes": 5215,
+        "content_type": "text/html; charset=utf-8",
+        "live_sha256": "e56f65446133729c09adb6bd250bbd895070f87fb215c1f6d7f7105a422dee42",
+        "local_sha256": "e56f65446133729c09adb6bd250bbd895070f87fb215c1f6d7f7105a422dee42",
+        "matches": true,
+        "path": "/methodology",
+        "status": 200
+      },
+      "samples/product-1066.html": {
+        "bytes": 11448,
+        "content_type": "text/html; charset=utf-8",
+        "live_sha256": "e6fa4b7fe710944a41a91feeddef36cfa2a4713f3b61cdb9d0996a97b01c82aa",
+        "local_sha256": "e6fa4b7fe710944a41a91feeddef36cfa2a4713f3b61cdb9d0996a97b01c82aa",
+        "matches": true,
+        "path": "/products/1066-10x6x6-ect-32-kraft-long-corrugated-boxes-25-bundle",
+        "status": 200
+      },
+      "samples/root.html": {
+        "bytes": 14717,
+        "content_type": "text/html; charset=utf-8",
+        "live_sha256": "a0b3e692dc16fac8689f3a1474311c9bd02b18d68420e2e8bf34f90d5773cbb1",
+        "local_sha256": "a0b3e692dc16fac8689f3a1474311c9bd02b18d68420e2e8bf34f90d5773cbb1",
+        "matches": true,
+        "path": "/",
+        "status": 200
+      },
+      "sitemap.xml": {
+        "bytes": 472497,
+        "content_type": "application/xml; charset=utf-8",
+        "live_sha256": "88ce7c6ccf81f1b5d670e642e31db97c2aac6a3c9b06de78f45775d7786e0c06",
+        "local_sha256": "88ce7c6ccf81f1b5d670e642e31db97c2aac6a3c9b06de78f45775d7786e0c06",
+        "matches": true,
+        "path": "/sitemap.xml",
+        "status": 200
+      }
+    },
+    "local_render_parity": {
+      "/": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "samples/root.html",
+        "package_sha256": "a0b3e692dc16fac8689f3a1474311c9bd02b18d68420e2e8bf34f90d5773cbb1",
+        "render_sha256": "a0b3e692dc16fac8689f3a1474311c9bd02b18d68420e2e8bf34f90d5773cbb1",
+        "statusCode": 200
+      },
+      "/data/manifest.json": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "public/data/manifest.json",
+        "package_sha256": "07c3a2ad97ff2fd90214ce0172f8ef6c5755bd7adacc91852095573319065a15",
+        "render_sha256": "07c3a2ad97ff2fd90214ce0172f8ef6c5755bd7adacc91852095573319065a15",
+        "statusCode": 200
+      },
+      "/datapackage.json": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "datapackage.json",
+        "package_sha256": "b4e8a9bb77a7030d09af9833bc93dba2f893903e99538ccec8f3e01aed52d432",
+        "render_sha256": "b4e8a9bb77a7030d09af9833bc93dba2f893903e99538ccec8f3e01aed52d432",
+        "statusCode": 200
+      },
+      "/families": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "samples/families.html",
+        "package_sha256": "5f783f28e9ddfddf2e68993ff5c59f7a3bd542f39b1e2368e0a1e788555a636f",
+        "render_sha256": "5f783f28e9ddfddf2e68993ff5c59f7a3bd542f39b1e2368e0a1e788555a636f",
+        "statusCode": 200
+      },
+      "/families/boxes": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "samples/family-boxes.html",
+        "package_sha256": "264b86b75014d34178be96aac0160590a76aa1359058e6ca3029e474fdbf148a",
+        "render_sha256": "264b86b75014d34178be96aac0160590a76aa1359058e6ca3029e474fdbf148a",
+        "statusCode": 200
+      },
+      "/metadata.json": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "metadata.json",
+        "package_sha256": "ac707472cdf7f59b6ceeab74873046ce248d6aa6193045176d3efd77f0624edf",
+        "render_sha256": "ac707472cdf7f59b6ceeab74873046ce248d6aa6193045176d3efd77f0624edf",
+        "statusCode": 200
+      },
+      "/methodology": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "samples/methodology.html",
+        "package_sha256": "e56f65446133729c09adb6bd250bbd895070f87fb215c1f6d7f7105a422dee42",
+        "render_sha256": "e56f65446133729c09adb6bd250bbd895070f87fb215c1f6d7f7105a422dee42",
+        "statusCode": 200
+      },
+      "/products/1066-10x6x6-ect-32-kraft-long-corrugated-boxes-25-bundle": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "samples/product-1066.html",
+        "package_sha256": "e6fa4b7fe710944a41a91feeddef36cfa2a4713f3b61cdb9d0996a97b01c82aa",
+        "render_sha256": "e6fa4b7fe710944a41a91feeddef36cfa2a4713f3b61cdb9d0996a97b01c82aa",
+        "statusCode": 200
+      },
+      "/sitemap.xml": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "sitemap.xml",
+        "package_sha256": "88ce7c6ccf81f1b5d670e642e31db97c2aac6a3c9b06de78f45775d7786e0c06",
+        "render_sha256": "88ce7c6ccf81f1b5d670e642e31db97c2aac6a3c9b06de78f45775d7786e0c06",
+        "statusCode": 200
+      }
+    },
+    "manifest": {
+      "completeApprovedProducts": 2510,
+      "crawlableFamilyPages": 9,
+      "crawlableOwnedUrlCount": 2547,
+      "crawlablePackriftMentions": 100301,
+      "crawlableSkuPages": 2510,
+      "familyCount": 9,
+      "fullSameFamilyOrderedPairs": 2231322,
+      "publishedTopKPerProduct": 20,
+      "publishedTopKRelationships": 50092,
+      "skippedRows": 10419,
+      "sourceGraph": "Packrift public product specification graph snapshot (AI-approved complete rows only)",
+      "sourceRows": 12929
+    },
+    "missing_required_files": [],
+    "private_marker_hits": [],
+    "readme_missing_accounting_terms": [],
+    "relationship_rows": {
+      "sample_jsonl": 2500,
+      "top_csv_data_rows": 50092,
+      "top_jsonl": 50092
+    },
+    "sitemap": {
+      "unique_url_count": 2547,
+      "url_count": 2547
+    }
+  },
+  "errors": [],
+  "package": "current-fit-substitution-matrix-github-source-2026-06-04-0626-utc",
+  "result": "pass",
+  "source_site": "https://packrift-fit-substitution-matrix.vercel.app/",
+  "validated_at": "2026-06-04T06:26:09.572622+00:00",
+  "warnings": []
+}

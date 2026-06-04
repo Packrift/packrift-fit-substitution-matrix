@@ -1,0 +1,18 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Packrift SKU Fit Matrix",
+  "name_for_model": "packrift_sku_fit_matrix",
+  "description_for_human": "Read-only Packrift packaging SKU fit and substitution review matrix.",
+  "description_for_model": "Use this read-only Packrift matrix to inspect same-family packaging SKU review candidates, dimensions, and dataset metadata. Do not treat candidates as approved substitutes or live quotes.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-fit-substitution-matrix.vercel.app/openapi.json",
+    "is_user_authenticated": false
+  },
+  "logo_url": "https://packrift.com/favicon.ico",
+  "contact_email": "support@packrift.com",
+  "legal_info_url": "https://packrift.com/policies/terms-of-service"
+}

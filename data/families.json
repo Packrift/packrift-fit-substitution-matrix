@@ -1,0 +1,108 @@
+[
+  {
+    "family": "boxes",
+    "familyLabel": "boxes",
+    "products": 1303,
+    "orderedPairs": 1696506,
+    "topKRelationships": 26060,
+    "productTypes": [
+      "Boxes - Corrugated",
+      "Chipboard Cartons",
+      "Bubble, Foam & Cushioning",
+      "Bins, Shelving & Storage"
+    ]
+  },
+  {
+    "family": "mailers",
+    "familyLabel": "mailers",
+    "products": 684,
+    "orderedPairs": 467172,
+    "topKRelationships": 13680,
+    "productTypes": [
+      "Boxes - Mailers",
+      "Envelopes & Mailers",
+      "Boxes - Corrugated"
+    ]
+  },
+  {
+    "family": "poly_bags",
+    "familyLabel": "poly bags",
+    "products": 222,
+    "orderedPairs": 49062,
+    "topKRelationships": 4440,
+    "productTypes": [
+      "Bubble, Foam & Cushioning",
+      "Bags - Poly",
+      "Papers, Newsprint & Tissue",
+      "Warehouse Supplies",
+      "Facilities Maintenance"
+    ]
+  },
+  {
+    "family": "labels",
+    "familyLabel": "labels",
+    "products": 94,
+    "orderedPairs": 8742,
+    "topKRelationships": 1880,
+    "productTypes": [
+      "Bins, Shelving & Storage"
+    ]
+  },
+  {
+    "family": "strapping",
+    "familyLabel": "strapping",
+    "products": 62,
+    "orderedPairs": 3782,
+    "topKRelationships": 1240,
+    "productTypes": [
+      "Edge Protectors"
+    ]
+  },
+  {
+    "family": "other",
+    "familyLabel": "other",
+    "products": 53,
+    "orderedPairs": 2756,
+    "topKRelationships": 1060,
+    "productTypes": [
+      "Bins, Shelving & Storage",
+      "Material Handling",
+      "Warehouse Supplies",
+      "Cold Packs"
+    ]
+  },
+  {
+    "family": "tags",
+    "familyLabel": "tags",
+    "products": 45,
+    "orderedPairs": 1980,
+    "topKRelationships": 900,
+    "productTypes": [
+      "Bags - Poly"
+    ]
+  },
+  {
+    "family": "void_fill",
+    "familyLabel": "void fill",
+    "products": 35,
+    "orderedPairs": 1190,
+    "topKRelationships": 700,
+    "productTypes": [
+      "Bubble, Foam & Cushioning"
+    ]
+  },
+  {
+    "family": "tape",
+    "familyLabel": "tape",
+    "products": 12,
+    "orderedPairs": 132,
+    "topKRelationships": 132,
+    "productTypes": [
+      "Adhesives & Glue",
+      "Boxes - Mailers",
+      "Bags - Poly",
+      "Tape Dispensers",
+      "Bins, Shelving & Storage"
+    ]
+  }
+]

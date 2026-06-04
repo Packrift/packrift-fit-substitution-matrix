@@ -1,0 +1,61 @@
+{
+  "data": {
+    "type": "dois",
+    "attributes": {
+      "event": "draft",
+      "titles": [
+        {
+          "title": "Packrift SKU Fit + Substitution Matrix"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Packrift",
+          "nameType": "Organizational"
+        }
+      ],
+      "publisher": "Packrift",
+      "publicationYear": 2026,
+      "types": {
+        "resourceTypeGeneral": "Dataset",
+        "resourceType": "SKU fit and substitution matrix"
+      },
+      "url": "https://packrift-fit-substitution-matrix.vercel.app/",
+      "descriptions": [
+        {
+          "descriptionType": "Abstract",
+          "description": "Source-backed same-family fit and substitution review candidates for AI-approved Packrift packaging SKUs."
+        }
+      ],
+      "subjects": [
+        {
+          "subject": "Packaging procurement"
+        },
+        {
+          "subject": "AI commerce"
+        },
+        {
+          "subject": "SKU substitution"
+        }
+      ],
+      "relatedIdentifiers": [
+        {
+          "relatedIdentifier": "https://packrift-operations-resource-graph.vercel.app/",
+          "relatedIdentifierType": "URL",
+          "relationType": "IsSupplementedBy"
+        },
+        {
+          "relatedIdentifier": "https://packrift.com/pages/tools",
+          "relatedIdentifierType": "URL",
+          "relationType": "IsSupplementedBy"
+        }
+      ],
+      "rightsList": [
+        {
+          "rights": "Packrift Terms of Service; separate open-data license not yet asserted",
+          "rightsUri": "https://packrift.com/policies/terms-of-service"
+        }
+      ]
+    }
+  }
+}

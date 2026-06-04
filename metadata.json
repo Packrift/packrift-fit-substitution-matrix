@@ -1,0 +1,212 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "sc": "https://schema.org/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://packrift-fit-substitution-matrix.vercel.app/",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "Packrift SKU Fit + Substitution Matrix",
+  "description": "Source-backed same-family fit and substitution review candidates for AI-approved Packrift packaging SKUs.",
+  "url": "https://packrift-fit-substitution-matrix.vercel.app/",
+  "version": "2026-05-28",
+  "datePublished": "2026-05-28",
+  "dateModified": "2026-05-28",
+  "license": "https://packrift.com/policies/terms-of-service",
+  "citation": [
+    "https://packrift-operations-resource-graph.vercel.app/",
+    "https://packrift.com/pages/tools"
+  ],
+  "cr:citeAs": "Packrift. (2026-05-28). Packrift SKU Fit + Substitution Matrix. https://packrift-fit-substitution-matrix.vercel.app/data/dataset-card.md",
+  "creator": {
+    "@type": "sc:Organization",
+    "name": "Packrift",
+    "url": "https://packrift.com/"
+  },
+  "publisher": {
+    "@type": "sc:Organization",
+    "name": "Packrift",
+    "url": "https://packrift.com/"
+  },
+  "keywords": [
+    "Packrift",
+    "packaging",
+    "SKU fit",
+    "substitution matrix",
+    "procurement",
+    "AI commerce"
+  ],
+  "isAccessibleForFree": true,
+  "dct:accessRights": "Public read-only metadata and review candidates; live price, freight, checkout, and substitute approval remain on Packrift.com.",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "https://packrift-fit-substitution-matrix.vercel.app/data/manifest.json",
+      "name": "Matrix manifest",
+      "contentUrl": "https://packrift-fit-substitution-matrix.vercel.app/data/manifest.json",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "https://packrift-fit-substitution-matrix.vercel.app/data/products.json",
+      "name": "Complete AI-approved SKU records",
+      "contentUrl": "https://packrift-fit-substitution-matrix.vercel.app/data/products.json",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "https://packrift-fit-substitution-matrix.vercel.app/data/families.json",
+      "name": "Family summary",
+      "contentUrl": "https://packrift-fit-substitution-matrix.vercel.app/data/families.json",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "https://packrift-fit-substitution-matrix.vercel.app/data/top-fit-relationships.jsonl",
+      "name": "Top fit relationships JSONL",
+      "contentUrl": "https://packrift-fit-substitution-matrix.vercel.app/data/top-fit-relationships.jsonl",
+      "encodingFormat": "application/x-ndjson"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "https://packrift-fit-substitution-matrix.vercel.app/data/top-fit-relationships.csv",
+      "name": "Top fit relationships CSV",
+      "contentUrl": "https://packrift-fit-substitution-matrix.vercel.app/data/top-fit-relationships.csv",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "https://packrift-fit-substitution-matrix.vercel.app/data/sample-fit-relationships.jsonl",
+      "name": "Sample fit relationships JSONL",
+      "contentUrl": "https://packrift-fit-substitution-matrix.vercel.app/data/sample-fit-relationships.jsonl",
+      "encodingFormat": "application/x-ndjson"
+    }
+  ],
+  "cr:recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "name": "products",
+      "description": "2,510 complete AI-approved Packrift SKU records.",
+      "key": {
+        "@id": "products/sku"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "products/sku",
+          "name": "sku",
+          "dataType": "sc:Text",
+          "description": "Packrift SKU."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "family",
+          "dataType": "sc:Text",
+          "description": "Normalized Packrift family."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "productUrl",
+          "dataType": "sc:URL",
+          "description": "Canonical Packrift product URL."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "length",
+          "dataType": "sc:Float",
+          "description": "Length in inches."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "width",
+          "dataType": "sc:Float",
+          "description": "Width in inches."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "height",
+          "dataType": "sc:Float",
+          "description": "Height in inches."
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "name": "top_fit_relationships",
+      "description": "50,092 top-K same-family review candidate relationships.",
+      "key": {
+        "@id": "top_fit_relationships/sourceSku"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "top_fit_relationships/sourceSku",
+          "name": "sourceSku",
+          "dataType": "sc:Text",
+          "description": "Source Packrift SKU."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "targetSku",
+          "dataType": "sc:Text",
+          "description": "Candidate target Packrift SKU."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "fitScore",
+          "dataType": "sc:Float",
+          "description": "Review-candidate proximity score."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "guardrail",
+          "dataType": "sc:Text",
+          "description": "Static candidate caveat."
+        }
+      ]
+    }
+  ],
+  "packriftCounts": {
+    "artifactDate": "2026-05-28",
+    "sourceGraph": "Packrift public product specification graph snapshot (AI-approved complete rows only)",
+    "sourceRows": 12929,
+    "sourceStatusCounts": {
+      "AI_APPROVE": 4854,
+      "AI_FIX": 7223,
+      "AI_HOLD": 852
+    },
+    "completeApprovedProducts": 2510,
+    "skippedRows": 10419,
+    "familyCount": 9,
+    "fullSameFamilyOrderedPairs": 2231322,
+    "publishedTopKPerProduct": 20,
+    "publishedTopKRelationships": 50092,
+    "crawlableSkuPages": 2510,
+    "crawlableFamilyPages": 9,
+    "crawlableOwnedUrlCount": 2547,
+    "crawlablePackriftMentions": 100301,
+    "guardrails": [
+      "This is an owned Packrift fit and substitution research asset, not a third-party backlink or referring-domain win.",
+      "Relationships are review candidates only; Packrift has not approved substitutes from this static matrix.",
+      "The score uses same-family dimension, volume, weight, and source price proximity from the current source graph.",
+      "Live price, stock, checkout, freight, fit approval, and purchasing decisions remain on Packrift.com.",
+      "AI_FIX, AI_HOLD, incomplete-dimension, missing-price, and missing-weight rows are excluded from the public fit matrix.",
+      "The full same-family pair universe is counted as dataset scope, not as crawlable backlink pages."
+    ]
+  },
+  "relatedAssets": [
+    {
+      "title": "Packrift Operations Resource Graph",
+      "url": "https://packrift-operations-resource-graph.vercel.app/",
+      "description": "AI-approved Packrift product operation records for procurement, warehouse, packing, and AI-commerce workflows."
+    },
+    {
+      "title": "Packrift packaging tools hub",
+      "url": "https://packrift.com/pages/tools",
+      "description": "Buyer-facing calculators, tools, and Packrift resource links on the live commerce domain."
+    }
+  ]
+}
